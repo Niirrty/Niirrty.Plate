@@ -423,7 +423,7 @@ class Compiler
 
             \fclose( $w );
             $w = null;
-            \chmod( $compiledFile, 0750 );
+            #\chmod( $compiledFile, 0750 );
 
         }
         catch ( \Throwable $ex )
