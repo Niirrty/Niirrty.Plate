@@ -1,7 +1,7 @@
 {
    "name": "niirrty/niirrty.plate",
    "type": "library",
-   "version": "0.6.5",
+   "version": "0.6.6",
    "description": "A PHP template engine.",
    "license": "MIT",
    "authors": [
